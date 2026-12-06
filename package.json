@@ -1,0 +1,8 @@
+{
+  "name": "screensaver-art",
+  "version": "0.4.1",
+  "description": "Steam screensaver art rotation for Decky",
+  "type": "module",
+  "author": "Jerrick Lewis",
+  "license": "MIT"
+}

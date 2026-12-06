@@ -1,0 +1,11 @@
+{
+  "name": "Screensaver Art",
+  "author": "Jerrick Lewis",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["screensaver", "artwork", "library", "customization"],
+    "description": "Fills Steam's screensaver with official in-game screenshots of your recently played games, AI-upscaled to your screen's resolution and reshuffled on a schedule. Your original art can be restored any time.",
+    "image": ""
+  }
+}
