@@ -1,8 +1,10 @@
 {
   "name": "screensaver-art",
   "version": "0.4.1",
-  "description": "Steam screensaver art rotation for Decky",
+  "description": "Fills Steam's screensaver with official in-game screenshots of your recently played games, AI-upscaled to your screen",
   "type": "module",
   "author": "Jerrick Lewis",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/JerrickLewis7190/decky-screensaver-art",
+  "homepage": "https://github.com/JerrickLewis7190/decky-screensaver-art"
 }
